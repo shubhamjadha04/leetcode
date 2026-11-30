@@ -121,6 +121,7 @@ Here i practice daily questions
 | [0832-flipping-an-image](https://github.com/shubhamjadha04/leetcode/tree/master/0832-flipping-an-image) |
 | [0860-lemonade-change](https://github.com/shubhamjadha04/leetcode/tree/master/0860-lemonade-change) |
 | [0867-transpose-matrix](https://github.com/shubhamjadha04/leetcode/tree/master/0867-transpose-matrix) |
+| [0896-monotonic-array](https://github.com/shubhamjadha04/leetcode/tree/master/0896-monotonic-array) |
 | [0905-sort-array-by-parity](https://github.com/shubhamjadha04/leetcode/tree/master/0905-sort-array-by-parity) |
 | [0912-sort-an-array](https://github.com/shubhamjadha04/leetcode/tree/master/0912-sort-an-array) |
 | [0922-sort-array-by-parity-ii](https://github.com/shubhamjadha04/leetcode/tree/master/0922-sort-array-by-parity-ii) |
