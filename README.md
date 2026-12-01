@@ -28,6 +28,7 @@ Here i practice daily questions
 | [0598-range-addition-ii](https://github.com/shubhamjadha04/leetcode/tree/master/0598-range-addition-ii) |
 | [0628-maximum-product-of-three-numbers](https://github.com/shubhamjadha04/leetcode/tree/master/0628-maximum-product-of-three-numbers) |
 | [0812-largest-triangle-area](https://github.com/shubhamjadha04/leetcode/tree/master/0812-largest-triangle-area) |
+| [0908-smallest-range-i](https://github.com/shubhamjadha04/leetcode/tree/master/0908-smallest-range-i) |
 | [1030-matrix-cells-in-distance-order](https://github.com/shubhamjadha04/leetcode/tree/master/1030-matrix-cells-in-distance-order) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/shubhamjadha04/leetcode/tree/master/1295-find-numbers-with-even-number-of-digits) |
 ## Database
@@ -123,6 +124,7 @@ Here i practice daily questions
 | [0867-transpose-matrix](https://github.com/shubhamjadha04/leetcode/tree/master/0867-transpose-matrix) |
 | [0896-monotonic-array](https://github.com/shubhamjadha04/leetcode/tree/master/0896-monotonic-array) |
 | [0905-sort-array-by-parity](https://github.com/shubhamjadha04/leetcode/tree/master/0905-sort-array-by-parity) |
+| [0908-smallest-range-i](https://github.com/shubhamjadha04/leetcode/tree/master/0908-smallest-range-i) |
 | [0912-sort-an-array](https://github.com/shubhamjadha04/leetcode/tree/master/0912-sort-an-array) |
 | [0922-sort-array-by-parity-ii](https://github.com/shubhamjadha04/leetcode/tree/master/0922-sort-array-by-parity-ii) |
 | [0977-squares-of-a-sorted-array](https://github.com/shubhamjadha04/leetcode/tree/master/0977-squares-of-a-sorted-array) |
