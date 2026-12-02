@@ -308,6 +308,7 @@ Here i practice daily questions
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/shubhamjadha04/leetcode/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0006-zigzag-conversion](https://github.com/shubhamjadha04/leetcode/tree/master/0006-zigzag-conversion) |
 | [0168-excel-sheet-column-title](https://github.com/shubhamjadha04/leetcode/tree/master/0168-excel-sheet-column-title) |
 | [0171-excel-sheet-column-number](https://github.com/shubhamjadha04/leetcode/tree/master/0171-excel-sheet-column-number) |
 | [0205-isomorphic-strings](https://github.com/shubhamjadha04/leetcode/tree/master/0205-isomorphic-strings) |
