@@ -72,6 +72,7 @@ Here i practice daily questions
 | ------- |
 | [0001-two-sum](https://github.com/shubhamjadha04/leetcode/tree/master/0001-two-sum) |
 | [0011-container-with-most-water](https://github.com/shubhamjadha04/leetcode/tree/master/0011-container-with-most-water) |
+| [0015-3sum](https://github.com/shubhamjadha04/leetcode/tree/master/0015-3sum) |
 | [0119-pascals-triangle-ii](https://github.com/shubhamjadha04/leetcode/tree/master/0119-pascals-triangle-ii) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/shubhamjadha04/leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/shubhamjadha04/leetcode/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
@@ -222,6 +223,7 @@ Here i practice daily questions
 ## Sorting
 |  |
 | ------- |
+| [0015-3sum](https://github.com/shubhamjadha04/leetcode/tree/master/0015-3sum) |
 | [0169-majority-element](https://github.com/shubhamjadha04/leetcode/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/shubhamjadha04/leetcode/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/shubhamjadha04/leetcode/tree/master/0242-valid-anagram) |
@@ -287,6 +289,7 @@ Here i practice daily questions
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/shubhamjadha04/leetcode/tree/master/0011-container-with-most-water) |
+| [0015-3sum](https://github.com/shubhamjadha04/leetcode/tree/master/0015-3sum) |
 | [0189-rotate-array](https://github.com/shubhamjadha04/leetcode/tree/master/0189-rotate-array) |
 | [0202-happy-number](https://github.com/shubhamjadha04/leetcode/tree/master/0202-happy-number) |
 | [0283-move-zeroes](https://github.com/shubhamjadha04/leetcode/tree/master/0283-move-zeroes) |
