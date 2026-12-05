@@ -145,6 +145,7 @@ Here i practice daily questions
 | [1366-rank-teams-by-votes](https://github.com/shubhamjadha04/leetcode/tree/master/1366-rank-teams-by-votes) |
 | [1480-running-sum-of-1d-array](https://github.com/shubhamjadha04/leetcode/tree/master/1480-running-sum-of-1d-array) |
 | [1920-build-array-from-permutation](https://github.com/shubhamjadha04/leetcode/tree/master/1920-build-array-from-permutation) |
+| [2133-check-if-every-row-and-column-contains-all-numbers](https://github.com/shubhamjadha04/leetcode/tree/master/2133-check-if-every-row-and-column-contains-all-numbers) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -211,6 +212,7 @@ Here i practice daily questions
 | [1346-check-if-n-and-its-double-exist](https://github.com/shubhamjadha04/leetcode/tree/master/1346-check-if-n-and-its-double-exist) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/shubhamjadha04/leetcode/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1366-rank-teams-by-votes](https://github.com/shubhamjadha04/leetcode/tree/master/1366-rank-teams-by-votes) |
+| [2133-check-if-every-row-and-column-contains-all-numbers](https://github.com/shubhamjadha04/leetcode/tree/master/2133-check-if-every-row-and-column-contains-all-numbers) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -372,6 +374,7 @@ Here i practice daily questions
 | [1030-matrix-cells-in-distance-order](https://github.com/shubhamjadha04/leetcode/tree/master/1030-matrix-cells-in-distance-order) |
 | [1337-the-k-weakest-rows-in-a-matrix](https://github.com/shubhamjadha04/leetcode/tree/master/1337-the-k-weakest-rows-in-a-matrix) |
 | [1351-count-negative-numbers-in-a-sorted-matrix](https://github.com/shubhamjadha04/leetcode/tree/master/1351-count-negative-numbers-in-a-sorted-matrix) |
+| [2133-check-if-every-row-and-column-contains-all-numbers](https://github.com/shubhamjadha04/leetcode/tree/master/2133-check-if-every-row-and-column-contains-all-numbers) |
 ## Simulation
 |  |
 | ------- |
