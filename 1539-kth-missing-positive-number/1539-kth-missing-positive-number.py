@@ -1,12 +1,18 @@
 class Solution:
     def findKthPositive(self, arr: list[int], k: int) -> int:
-        arr_set = set(arr)
+        left = 0
+        right = len(arr)
 
-        count = 0
+        while left < right:
+            mid = (left+right)//2
 
-        for num in range(1, max(arr) + k + 1):
-            if num not in arr_set:
-                count += 1
+            missing = arr[mid] - (mid+1)
 
-            if count == k:
-                return num
+            if missing < k:
+                left = mid +1
+
+            else:
+                right = mid
+
+
+        return left + k
