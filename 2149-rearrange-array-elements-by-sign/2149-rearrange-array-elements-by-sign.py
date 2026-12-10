@@ -1,20 +1,17 @@
 class Solution:
     def rearrangeArray(self, nums: list[int]) -> list[int]:
-        neg = []
-        pos = []
-        res = []
+        res =  [0]* len(nums)
 
-        for i in range(len(nums)):
-            if nums[i] < 0:
-                neg.append(nums[i])
+        pos = 0
+        neg = 1
 
-            else:
-                pos.append(nums[i])
+        for num in nums:
+            if num < 0:
+                res[neg] = num
+                neg+=2
 
-        
-        for i in range(len(pos)):
-            res.append(pos[i])
-            res.append(neg[i])
+            if num > 0:
+                res[pos] = num
+                pos+=2
 
-        return res
-        
+        return res        
