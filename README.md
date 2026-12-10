@@ -153,6 +153,7 @@ Here i practice daily questions
 | [1539-kth-missing-positive-number](https://github.com/shubhamjadha04/leetcode/tree/master/1539-kth-missing-positive-number) |
 | [1920-build-array-from-permutation](https://github.com/shubhamjadha04/leetcode/tree/master/1920-build-array-from-permutation) |
 | [2133-check-if-every-row-and-column-contains-all-numbers](https://github.com/shubhamjadha04/leetcode/tree/master/2133-check-if-every-row-and-column-contains-all-numbers) |
+| [2149-rearrange-array-elements-by-sign](https://github.com/shubhamjadha04/leetcode/tree/master/2149-rearrange-array-elements-by-sign) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -320,6 +321,7 @@ Here i practice daily questions
 | [0977-squares-of-a-sorted-array](https://github.com/shubhamjadha04/leetcode/tree/master/0977-squares-of-a-sorted-array) |
 | [1346-check-if-n-and-its-double-exist](https://github.com/shubhamjadha04/leetcode/tree/master/1346-check-if-n-and-its-double-exist) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/shubhamjadha04/leetcode/tree/master/1385-find-the-distance-value-between-two-arrays) |
+| [2149-rearrange-array-elements-by-sign](https://github.com/shubhamjadha04/leetcode/tree/master/2149-rearrange-array-elements-by-sign) |
 ## Design
 |  |
 | ------- |
@@ -410,6 +412,7 @@ Here i practice daily questions
 | [0832-flipping-an-image](https://github.com/shubhamjadha04/leetcode/tree/master/0832-flipping-an-image) |
 | [0867-transpose-matrix](https://github.com/shubhamjadha04/leetcode/tree/master/0867-transpose-matrix) |
 | [1920-build-array-from-permutation](https://github.com/shubhamjadha04/leetcode/tree/master/1920-build-array-from-permutation) |
+| [2149-rearrange-array-elements-by-sign](https://github.com/shubhamjadha04/leetcode/tree/master/2149-rearrange-array-elements-by-sign) |
 ## Stack
 |  |
 | ------- |
