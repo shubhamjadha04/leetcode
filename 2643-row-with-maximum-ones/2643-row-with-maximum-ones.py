@@ -4,7 +4,7 @@ class Solution:
         count_one = 0
 
         for i in range(len(mat)):
-            one = mat[i].count(1)
+            one = sum(mat[i])
 
             if one > count_one:
                 count_one = one
