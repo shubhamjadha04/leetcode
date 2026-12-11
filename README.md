@@ -7,6 +7,7 @@ Here i practice daily questions
 |  |
 | ------- |
 | [0009-palindrome-number](https://github.com/shubhamjadha04/leetcode/tree/master/0009-palindrome-number) |
+| [0048-rotate-image](https://github.com/shubhamjadha04/leetcode/tree/master/0048-rotate-image) |
 | [0168-excel-sheet-column-title](https://github.com/shubhamjadha04/leetcode/tree/master/0168-excel-sheet-column-title) |
 | [0171-excel-sheet-column-number](https://github.com/shubhamjadha04/leetcode/tree/master/0171-excel-sheet-column-number) |
 | [0189-rotate-array](https://github.com/shubhamjadha04/leetcode/tree/master/0189-rotate-array) |
@@ -74,6 +75,7 @@ Here i practice daily questions
 | [0001-two-sum](https://github.com/shubhamjadha04/leetcode/tree/master/0001-two-sum) |
 | [0011-container-with-most-water](https://github.com/shubhamjadha04/leetcode/tree/master/0011-container-with-most-water) |
 | [0015-3sum](https://github.com/shubhamjadha04/leetcode/tree/master/0015-3sum) |
+| [0048-rotate-image](https://github.com/shubhamjadha04/leetcode/tree/master/0048-rotate-image) |
 | [0073-set-matrix-zeroes](https://github.com/shubhamjadha04/leetcode/tree/master/0073-set-matrix-zeroes) |
 | [0119-pascals-triangle-ii](https://github.com/shubhamjadha04/leetcode/tree/master/0119-pascals-triangle-ii) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/shubhamjadha04/leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
@@ -391,6 +393,7 @@ Here i practice daily questions
 ## Matrix
 |  |
 | ------- |
+| [0048-rotate-image](https://github.com/shubhamjadha04/leetcode/tree/master/0048-rotate-image) |
 | [0073-set-matrix-zeroes](https://github.com/shubhamjadha04/leetcode/tree/master/0073-set-matrix-zeroes) |
 | [0463-island-perimeter](https://github.com/shubhamjadha04/leetcode/tree/master/0463-island-perimeter) |
 | [0566-reshape-the-matrix](https://github.com/shubhamjadha04/leetcode/tree/master/0566-reshape-the-matrix) |
