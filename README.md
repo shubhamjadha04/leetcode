@@ -74,6 +74,7 @@ Here i practice daily questions
 | [0001-two-sum](https://github.com/shubhamjadha04/leetcode/tree/master/0001-two-sum) |
 | [0011-container-with-most-water](https://github.com/shubhamjadha04/leetcode/tree/master/0011-container-with-most-water) |
 | [0015-3sum](https://github.com/shubhamjadha04/leetcode/tree/master/0015-3sum) |
+| [0073-set-matrix-zeroes](https://github.com/shubhamjadha04/leetcode/tree/master/0073-set-matrix-zeroes) |
 | [0119-pascals-triangle-ii](https://github.com/shubhamjadha04/leetcode/tree/master/0119-pascals-triangle-ii) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/shubhamjadha04/leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/shubhamjadha04/leetcode/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
@@ -191,6 +192,7 @@ Here i practice daily questions
 | ------- |
 | [0001-two-sum](https://github.com/shubhamjadha04/leetcode/tree/master/0001-two-sum) |
 | [0003-longest-substring-without-repeating-characters](https://github.com/shubhamjadha04/leetcode/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0073-set-matrix-zeroes](https://github.com/shubhamjadha04/leetcode/tree/master/0073-set-matrix-zeroes) |
 | [0169-majority-element](https://github.com/shubhamjadha04/leetcode/tree/master/0169-majority-element) |
 | [0202-happy-number](https://github.com/shubhamjadha04/leetcode/tree/master/0202-happy-number) |
 | [0205-isomorphic-strings](https://github.com/shubhamjadha04/leetcode/tree/master/0205-isomorphic-strings) |
@@ -389,6 +391,7 @@ Here i practice daily questions
 ## Matrix
 |  |
 | ------- |
+| [0073-set-matrix-zeroes](https://github.com/shubhamjadha04/leetcode/tree/master/0073-set-matrix-zeroes) |
 | [0463-island-perimeter](https://github.com/shubhamjadha04/leetcode/tree/master/0463-island-perimeter) |
 | [0566-reshape-the-matrix](https://github.com/shubhamjadha04/leetcode/tree/master/0566-reshape-the-matrix) |
 | [0661-image-smoother](https://github.com/shubhamjadha04/leetcode/tree/master/0661-image-smoother) |
