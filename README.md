@@ -83,6 +83,7 @@ Here i practice daily questions
 | [0123-best-time-to-buy-and-sell-stock-iii](https://github.com/shubhamjadha04/leetcode/tree/master/0123-best-time-to-buy-and-sell-stock-iii) |
 | [0136-single-number](https://github.com/shubhamjadha04/leetcode/tree/master/0136-single-number) |
 | [0137-single-number-ii](https://github.com/shubhamjadha04/leetcode/tree/master/0137-single-number-ii) |
+| [0162-find-peak-element](https://github.com/shubhamjadha04/leetcode/tree/master/0162-find-peak-element) |
 | [0169-majority-element](https://github.com/shubhamjadha04/leetcode/tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/shubhamjadha04/leetcode/tree/master/0189-rotate-array) |
 | [0217-contains-duplicate](https://github.com/shubhamjadha04/leetcode/tree/master/0217-contains-duplicate) |
@@ -293,6 +294,7 @@ Here i practice daily questions
 ## Binary Search
 |  |
 | ------- |
+| [0162-find-peak-element](https://github.com/shubhamjadha04/leetcode/tree/master/0162-find-peak-element) |
 | [0268-missing-number](https://github.com/shubhamjadha04/leetcode/tree/master/0268-missing-number) |
 | [0278-first-bad-version](https://github.com/shubhamjadha04/leetcode/tree/master/0278-first-bad-version) |
 | [0367-valid-perfect-square](https://github.com/shubhamjadha04/leetcode/tree/master/0367-valid-perfect-square) |
