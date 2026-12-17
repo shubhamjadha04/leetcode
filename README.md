@@ -391,6 +391,7 @@ Here i practice daily questions
 | [0804-unique-morse-code-words](https://github.com/shubhamjadha04/leetcode/tree/master/0804-unique-morse-code-words) |
 | [0806-number-of-lines-to-write-string](https://github.com/shubhamjadha04/leetcode/tree/master/0806-number-of-lines-to-write-string) |
 | [0819-most-common-word](https://github.com/shubhamjadha04/leetcode/tree/master/0819-most-common-word) |
+| [0824-goat-latin](https://github.com/shubhamjadha04/leetcode/tree/master/0824-goat-latin) |
 | [0859-buddy-strings](https://github.com/shubhamjadha04/leetcode/tree/master/0859-buddy-strings) |
 | [0884-uncommon-words-from-two-sentences](https://github.com/shubhamjadha04/leetcode/tree/master/0884-uncommon-words-from-two-sentences) |
 | [1366-rank-teams-by-votes](https://github.com/shubhamjadha04/leetcode/tree/master/1366-rank-teams-by-votes) |
