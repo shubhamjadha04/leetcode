@@ -1,6 +1,10 @@
 class Solution:
     def hammingWeight(self, n: int) -> int:
-        num = bin(n)
+        res = 0
 
-        return num.count("1")
+        while n:
+            res += n & 1
+            n >>= 1
+
+        return res
         
