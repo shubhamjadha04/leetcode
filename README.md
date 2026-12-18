@@ -145,6 +145,7 @@ Here i practice daily questions
 | [1030-matrix-cells-in-distance-order](https://github.com/shubhamjadha04/leetcode/tree/master/1030-matrix-cells-in-distance-order) |
 | [1051-height-checker](https://github.com/shubhamjadha04/leetcode/tree/master/1051-height-checker) |
 | [1122-relative-sort-array](https://github.com/shubhamjadha04/leetcode/tree/master/1122-relative-sort-array) |
+| [1160-find-words-that-can-be-formed-by-characters](https://github.com/shubhamjadha04/leetcode/tree/master/1160-find-words-that-can-be-formed-by-characters) |
 | [1232-check-if-it-is-a-straight-line](https://github.com/shubhamjadha04/leetcode/tree/master/1232-check-if-it-is-a-straight-line) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/shubhamjadha04/leetcode/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1331-rank-transform-of-an-array](https://github.com/shubhamjadha04/leetcode/tree/master/1331-rank-transform-of-an-array) |
@@ -232,6 +233,7 @@ Here i practice daily questions
 | [0884-uncommon-words-from-two-sentences](https://github.com/shubhamjadha04/leetcode/tree/master/0884-uncommon-words-from-two-sentences) |
 | [0914-x-of-a-kind-in-a-deck-of-cards](https://github.com/shubhamjadha04/leetcode/tree/master/0914-x-of-a-kind-in-a-deck-of-cards) |
 | [1122-relative-sort-array](https://github.com/shubhamjadha04/leetcode/tree/master/1122-relative-sort-array) |
+| [1160-find-words-that-can-be-formed-by-characters](https://github.com/shubhamjadha04/leetcode/tree/master/1160-find-words-that-can-be-formed-by-characters) |
 | [1331-rank-transform-of-an-array](https://github.com/shubhamjadha04/leetcode/tree/master/1331-rank-transform-of-an-array) |
 | [1346-check-if-n-and-its-double-exist](https://github.com/shubhamjadha04/leetcode/tree/master/1346-check-if-n-and-its-double-exist) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/shubhamjadha04/leetcode/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
@@ -287,6 +289,7 @@ Here i practice daily questions
 | [0819-most-common-word](https://github.com/shubhamjadha04/leetcode/tree/master/0819-most-common-word) |
 | [0884-uncommon-words-from-two-sentences](https://github.com/shubhamjadha04/leetcode/tree/master/0884-uncommon-words-from-two-sentences) |
 | [0914-x-of-a-kind-in-a-deck-of-cards](https://github.com/shubhamjadha04/leetcode/tree/master/0914-x-of-a-kind-in-a-deck-of-cards) |
+| [1160-find-words-that-can-be-formed-by-characters](https://github.com/shubhamjadha04/leetcode/tree/master/1160-find-words-that-can-be-formed-by-characters) |
 | [1356-sort-integers-by-the-number-of-1-bits](https://github.com/shubhamjadha04/leetcode/tree/master/1356-sort-integers-by-the-number-of-1-bits) |
 | [1366-rank-teams-by-votes](https://github.com/shubhamjadha04/leetcode/tree/master/1366-rank-teams-by-votes) |
 | [1394-find-lucky-integer-in-an-array](https://github.com/shubhamjadha04/leetcode/tree/master/1394-find-lucky-integer-in-an-array) |
@@ -394,6 +397,7 @@ Here i practice daily questions
 | [0824-goat-latin](https://github.com/shubhamjadha04/leetcode/tree/master/0824-goat-latin) |
 | [0859-buddy-strings](https://github.com/shubhamjadha04/leetcode/tree/master/0859-buddy-strings) |
 | [0884-uncommon-words-from-two-sentences](https://github.com/shubhamjadha04/leetcode/tree/master/0884-uncommon-words-from-two-sentences) |
+| [1160-find-words-that-can-be-formed-by-characters](https://github.com/shubhamjadha04/leetcode/tree/master/1160-find-words-that-can-be-formed-by-characters) |
 | [1366-rank-teams-by-votes](https://github.com/shubhamjadha04/leetcode/tree/master/1366-rank-teams-by-votes) |
 ## Quicksort
 |  |
