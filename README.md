@@ -50,6 +50,7 @@ Here i practice daily questions
 | [0626-exchange-seats](https://github.com/shubhamjadha04/leetcode/tree/master/0626-exchange-seats) |
 | [1045-customers-who-bought-all-products](https://github.com/shubhamjadha04/leetcode/tree/master/1045-customers-who-bought-all-products) |
 | [1070-product-sales-analysis-iii](https://github.com/shubhamjadha04/leetcode/tree/master/1070-product-sales-analysis-iii) |
+| [1148-article-views-i](https://github.com/shubhamjadha04/leetcode/tree/master/1148-article-views-i) |
 | [1158-market-analysis-i](https://github.com/shubhamjadha04/leetcode/tree/master/1158-market-analysis-i) |
 | [1164-product-price-at-a-given-date](https://github.com/shubhamjadha04/leetcode/tree/master/1164-product-price-at-a-given-date) |
 | [1174-immediate-food-delivery-ii](https://github.com/shubhamjadha04/leetcode/tree/master/1174-immediate-food-delivery-ii) |
