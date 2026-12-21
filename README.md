@@ -78,6 +78,7 @@ Here i practice daily questions
 | [0011-container-with-most-water](https://github.com/shubhamjadha04/leetcode/tree/master/0011-container-with-most-water) |
 | [0015-3sum](https://github.com/shubhamjadha04/leetcode/tree/master/0015-3sum) |
 | [0048-rotate-image](https://github.com/shubhamjadha04/leetcode/tree/master/0048-rotate-image) |
+| [0049-group-anagrams](https://github.com/shubhamjadha04/leetcode/tree/master/0049-group-anagrams) |
 | [0073-set-matrix-zeroes](https://github.com/shubhamjadha04/leetcode/tree/master/0073-set-matrix-zeroes) |
 | [0074-search-a-2d-matrix](https://github.com/shubhamjadha04/leetcode/tree/master/0074-search-a-2d-matrix) |
 | [0119-pascals-triangle-ii](https://github.com/shubhamjadha04/leetcode/tree/master/0119-pascals-triangle-ii) |
@@ -208,6 +209,7 @@ Here i practice daily questions
 | ------- |
 | [0001-two-sum](https://github.com/shubhamjadha04/leetcode/tree/master/0001-two-sum) |
 | [0003-longest-substring-without-repeating-characters](https://github.com/shubhamjadha04/leetcode/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0049-group-anagrams](https://github.com/shubhamjadha04/leetcode/tree/master/0049-group-anagrams) |
 | [0073-set-matrix-zeroes](https://github.com/shubhamjadha04/leetcode/tree/master/0073-set-matrix-zeroes) |
 | [0169-majority-element](https://github.com/shubhamjadha04/leetcode/tree/master/0169-majority-element) |
 | [0202-happy-number](https://github.com/shubhamjadha04/leetcode/tree/master/0202-happy-number) |
@@ -255,6 +257,7 @@ Here i practice daily questions
 |  |
 | ------- |
 | [0015-3sum](https://github.com/shubhamjadha04/leetcode/tree/master/0015-3sum) |
+| [0049-group-anagrams](https://github.com/shubhamjadha04/leetcode/tree/master/0049-group-anagrams) |
 | [0169-majority-element](https://github.com/shubhamjadha04/leetcode/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/shubhamjadha04/leetcode/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/shubhamjadha04/leetcode/tree/master/0242-valid-anagram) |
@@ -372,6 +375,7 @@ Here i practice daily questions
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/shubhamjadha04/leetcode/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0006-zigzag-conversion](https://github.com/shubhamjadha04/leetcode/tree/master/0006-zigzag-conversion) |
+| [0049-group-anagrams](https://github.com/shubhamjadha04/leetcode/tree/master/0049-group-anagrams) |
 | [0168-excel-sheet-column-title](https://github.com/shubhamjadha04/leetcode/tree/master/0168-excel-sheet-column-title) |
 | [0171-excel-sheet-column-number](https://github.com/shubhamjadha04/leetcode/tree/master/0171-excel-sheet-column-number) |
 | [0205-isomorphic-strings](https://github.com/shubhamjadha04/leetcode/tree/master/0205-isomorphic-strings) |
