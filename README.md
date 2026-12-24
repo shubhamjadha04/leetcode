@@ -160,6 +160,7 @@ Here i practice daily questions
 | [1366-rank-teams-by-votes](https://github.com/shubhamjadha04/leetcode/tree/master/1366-rank-teams-by-votes) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/shubhamjadha04/leetcode/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1394-find-lucky-integer-in-an-array](https://github.com/shubhamjadha04/leetcode/tree/master/1394-find-lucky-integer-in-an-array) |
+| [1403-minimum-subsequence-in-non-increasing-order](https://github.com/shubhamjadha04/leetcode/tree/master/1403-minimum-subsequence-in-non-increasing-order) |
 | [1480-running-sum-of-1d-array](https://github.com/shubhamjadha04/leetcode/tree/master/1480-running-sum-of-1d-array) |
 | [1539-kth-missing-positive-number](https://github.com/shubhamjadha04/leetcode/tree/master/1539-kth-missing-positive-number) |
 | [1608-special-array-with-x-elements-greater-than-or-equal-x](https://github.com/shubhamjadha04/leetcode/tree/master/1608-special-array-with-x-elements-greater-than-or-equal-x) |
@@ -189,6 +190,7 @@ Here i practice daily questions
 | [0605-can-place-flowers](https://github.com/shubhamjadha04/leetcode/tree/master/0605-can-place-flowers) |
 | [0860-lemonade-change](https://github.com/shubhamjadha04/leetcode/tree/master/0860-lemonade-change) |
 | [1005-maximize-sum-of-array-after-k-negations](https://github.com/shubhamjadha04/leetcode/tree/master/1005-maximize-sum-of-array-after-k-negations) |
+| [1403-minimum-subsequence-in-non-increasing-order](https://github.com/shubhamjadha04/leetcode/tree/master/1403-minimum-subsequence-in-non-increasing-order) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -288,6 +290,7 @@ Here i practice daily questions
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/shubhamjadha04/leetcode/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1366-rank-teams-by-votes](https://github.com/shubhamjadha04/leetcode/tree/master/1366-rank-teams-by-votes) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/shubhamjadha04/leetcode/tree/master/1385-find-the-distance-value-between-two-arrays) |
+| [1403-minimum-subsequence-in-non-increasing-order](https://github.com/shubhamjadha04/leetcode/tree/master/1403-minimum-subsequence-in-non-increasing-order) |
 | [1608-special-array-with-x-elements-greater-than-or-equal-x](https://github.com/shubhamjadha04/leetcode/tree/master/1608-special-array-with-x-elements-greater-than-or-equal-x) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/shubhamjadha04/leetcode/tree/master/2089-find-target-indices-after-sorting-array) |
 ## Counting
