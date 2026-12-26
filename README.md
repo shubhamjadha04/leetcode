@@ -182,6 +182,7 @@ Here i practice daily questions
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/shubhamjadha04/leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/shubhamjadha04/leetcode/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0123-best-time-to-buy-and-sell-stock-iii](https://github.com/shubhamjadha04/leetcode/tree/master/0123-best-time-to-buy-and-sell-stock-iii) |
+| [0131-palindrome-partitioning](https://github.com/shubhamjadha04/leetcode/tree/master/0131-palindrome-partitioning) |
 | [0338-counting-bits](https://github.com/shubhamjadha04/leetcode/tree/master/0338-counting-bits) |
 | [0392-is-subsequence](https://github.com/shubhamjadha04/leetcode/tree/master/0392-is-subsequence) |
 | [0509-fibonacci-number](https://github.com/shubhamjadha04/leetcode/tree/master/0509-fibonacci-number) |
@@ -392,6 +393,7 @@ Here i practice daily questions
 | [0017-letter-combinations-of-a-phone-number](https://github.com/shubhamjadha04/leetcode/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0022-generate-parentheses](https://github.com/shubhamjadha04/leetcode/tree/master/0022-generate-parentheses) |
 | [0049-group-anagrams](https://github.com/shubhamjadha04/leetcode/tree/master/0049-group-anagrams) |
+| [0131-palindrome-partitioning](https://github.com/shubhamjadha04/leetcode/tree/master/0131-palindrome-partitioning) |
 | [0168-excel-sheet-column-title](https://github.com/shubhamjadha04/leetcode/tree/master/0168-excel-sheet-column-title) |
 | [0171-excel-sheet-column-number](https://github.com/shubhamjadha04/leetcode/tree/master/0171-excel-sheet-column-number) |
 | [0205-isomorphic-strings](https://github.com/shubhamjadha04/leetcode/tree/master/0205-isomorphic-strings) |
@@ -503,6 +505,7 @@ Here i practice daily questions
 | [0022-generate-parentheses](https://github.com/shubhamjadha04/leetcode/tree/master/0022-generate-parentheses) |
 | [0039-combination-sum](https://github.com/shubhamjadha04/leetcode/tree/master/0039-combination-sum) |
 | [0040-combination-sum-ii](https://github.com/shubhamjadha04/leetcode/tree/master/0040-combination-sum-ii) |
+| [0131-palindrome-partitioning](https://github.com/shubhamjadha04/leetcode/tree/master/0131-palindrome-partitioning) |
 | [0216-combination-sum-iii](https://github.com/shubhamjadha04/leetcode/tree/master/0216-combination-sum-iii) |
 | [0257-binary-tree-paths](https://github.com/shubhamjadha04/leetcode/tree/master/0257-binary-tree-paths) |
 ## Tree
