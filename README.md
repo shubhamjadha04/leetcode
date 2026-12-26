@@ -172,6 +172,7 @@ Here i practice daily questions
 | [2133-check-if-every-row-and-column-contains-all-numbers](https://github.com/shubhamjadha04/leetcode/tree/master/2133-check-if-every-row-and-column-contains-all-numbers) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/shubhamjadha04/leetcode/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2643-row-with-maximum-ones](https://github.com/shubhamjadha04/leetcode/tree/master/2643-row-with-maximum-ones) |
+| [3842-toggle-light-bulbs](https://github.com/shubhamjadha04/leetcode/tree/master/3842-toggle-light-bulbs) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -254,6 +255,7 @@ Here i practice daily questions
 | [1366-rank-teams-by-votes](https://github.com/shubhamjadha04/leetcode/tree/master/1366-rank-teams-by-votes) |
 | [1394-find-lucky-integer-in-an-array](https://github.com/shubhamjadha04/leetcode/tree/master/1394-find-lucky-integer-in-an-array) |
 | [2133-check-if-every-row-and-column-contains-all-numbers](https://github.com/shubhamjadha04/leetcode/tree/master/2133-check-if-every-row-and-column-contains-all-numbers) |
+| [3842-toggle-light-bulbs](https://github.com/shubhamjadha04/leetcode/tree/master/3842-toggle-light-bulbs) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -296,6 +298,7 @@ Here i practice daily questions
 | [1403-minimum-subsequence-in-non-increasing-order](https://github.com/shubhamjadha04/leetcode/tree/master/1403-minimum-subsequence-in-non-increasing-order) |
 | [1608-special-array-with-x-elements-greater-than-or-equal-x](https://github.com/shubhamjadha04/leetcode/tree/master/1608-special-array-with-x-elements-greater-than-or-equal-x) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/shubhamjadha04/leetcode/tree/master/2089-find-target-indices-after-sorting-array) |
+| [3842-toggle-light-bulbs](https://github.com/shubhamjadha04/leetcode/tree/master/3842-toggle-light-bulbs) |
 ## Counting
 |  |
 | ------- |
@@ -466,6 +469,7 @@ Here i practice daily questions
 | [0867-transpose-matrix](https://github.com/shubhamjadha04/leetcode/tree/master/0867-transpose-matrix) |
 | [1920-build-array-from-permutation](https://github.com/shubhamjadha04/leetcode/tree/master/1920-build-array-from-permutation) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/shubhamjadha04/leetcode/tree/master/2149-rearrange-array-elements-by-sign) |
+| [3842-toggle-light-bulbs](https://github.com/shubhamjadha04/leetcode/tree/master/3842-toggle-light-bulbs) |
 ## Stack
 |  |
 | ------- |
