@@ -8,6 +8,7 @@ Here i practice daily questions
 | ------- |
 | [0009-palindrome-number](https://github.com/shubhamjadha04/leetcode/tree/master/0009-palindrome-number) |
 | [0048-rotate-image](https://github.com/shubhamjadha04/leetcode/tree/master/0048-rotate-image) |
+| [0050-powx-n](https://github.com/shubhamjadha04/leetcode/tree/master/0050-powx-n) |
 | [0168-excel-sheet-column-title](https://github.com/shubhamjadha04/leetcode/tree/master/0168-excel-sheet-column-title) |
 | [0171-excel-sheet-column-number](https://github.com/shubhamjadha04/leetcode/tree/master/0171-excel-sheet-column-number) |
 | [0189-rotate-array](https://github.com/shubhamjadha04/leetcode/tree/master/0189-rotate-array) |
@@ -575,6 +576,7 @@ Here i practice daily questions
 ## Recursion
 |  |
 | ------- |
+| [0050-powx-n](https://github.com/shubhamjadha04/leetcode/tree/master/0050-powx-n) |
 | [0231-power-of-two](https://github.com/shubhamjadha04/leetcode/tree/master/0231-power-of-two) |
 | [0326-power-of-three](https://github.com/shubhamjadha04/leetcode/tree/master/0326-power-of-three) |
 | [0342-power-of-four](https://github.com/shubhamjadha04/leetcode/tree/master/0342-power-of-four) |
