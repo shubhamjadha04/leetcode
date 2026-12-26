@@ -1,13 +1,13 @@
 class Solution:
     def permuteUnique(self, nums: list[int]) -> list[list[int]]:
-        res = []
+        res = set()
         visited = [False] *  len(nums)
 
         def backtrack(sub,visited):
 
             if len(sub) == len(nums):
-                if sub not in res:
-                    res.append(sub.copy())
+                res.add(tuple(sub))
+                
                 return 
 
             for i in range(len(nums)):
@@ -20,4 +20,4 @@ class Solution:
                     visited[i] = False
 
         backtrack([],visited)
-        return res        
+        return list(res)        
