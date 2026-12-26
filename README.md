@@ -92,6 +92,7 @@ Here i practice daily questions
 | [0162-find-peak-element](https://github.com/shubhamjadha04/leetcode/tree/master/0162-find-peak-element) |
 | [0169-majority-element](https://github.com/shubhamjadha04/leetcode/tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/shubhamjadha04/leetcode/tree/master/0189-rotate-array) |
+| [0216-combination-sum-iii](https://github.com/shubhamjadha04/leetcode/tree/master/0216-combination-sum-iii) |
 | [0217-contains-duplicate](https://github.com/shubhamjadha04/leetcode/tree/master/0217-contains-duplicate) |
 | [0219-contains-duplicate-ii](https://github.com/shubhamjadha04/leetcode/tree/master/0219-contains-duplicate-ii) |
 | [0228-summary-ranges](https://github.com/shubhamjadha04/leetcode/tree/master/0228-summary-ranges) |
@@ -494,6 +495,7 @@ Here i practice daily questions
 | [0022-generate-parentheses](https://github.com/shubhamjadha04/leetcode/tree/master/0022-generate-parentheses) |
 | [0039-combination-sum](https://github.com/shubhamjadha04/leetcode/tree/master/0039-combination-sum) |
 | [0040-combination-sum-ii](https://github.com/shubhamjadha04/leetcode/tree/master/0040-combination-sum-ii) |
+| [0216-combination-sum-iii](https://github.com/shubhamjadha04/leetcode/tree/master/0216-combination-sum-iii) |
 | [0257-binary-tree-paths](https://github.com/shubhamjadha04/leetcode/tree/master/0257-binary-tree-paths) |
 ## Tree
 |  |
