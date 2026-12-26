@@ -1,23 +1,31 @@
 class Solution:
     def permuteUnique(self, nums: list[int]) -> list[list[int]]:
-        res = set()
-        visited = [False] *  len(nums)
 
-        def backtrack(sub,visited):
+        nums.sort()
+        res = []
+        visited = [False] * len(nums)
+
+        def backtrack(sub):
 
             if len(sub) == len(nums):
-                res.add(tuple(sub))
-                
-                return 
+                res.append(sub.copy())
+                return
 
             for i in range(len(nums)):
-                if visited[i] == False:
-                    sub.append(nums[i])
-                    visited[i] = True
-                    backtrack(sub,visited)
 
-                    sub.pop()
-                    visited[i] = False
+                if visited[i]:
+                    continue
 
-        backtrack([],visited)
-        return list(res)        
+                if i > 0 and nums[i] == nums[i-1] and not visited[i-1]:
+                    continue
+
+                sub.append(nums[i])
+                visited[i] = True
+
+                backtrack(sub)
+
+                sub.pop()
+                visited[i] = False
+
+        backtrack([])
+        return res
