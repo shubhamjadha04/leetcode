@@ -86,6 +86,7 @@ Here i practice daily questions
 | [0049-group-anagrams](https://github.com/shubhamjadha04/leetcode/tree/master/0049-group-anagrams) |
 | [0073-set-matrix-zeroes](https://github.com/shubhamjadha04/leetcode/tree/master/0073-set-matrix-zeroes) |
 | [0074-search-a-2d-matrix](https://github.com/shubhamjadha04/leetcode/tree/master/0074-search-a-2d-matrix) |
+| [0078-subsets](https://github.com/shubhamjadha04/leetcode/tree/master/0078-subsets) |
 | [0119-pascals-triangle-ii](https://github.com/shubhamjadha04/leetcode/tree/master/0119-pascals-triangle-ii) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/shubhamjadha04/leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/shubhamjadha04/leetcode/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
@@ -202,6 +203,7 @@ Here i practice daily questions
 ## Bit Manipulation
 |  |
 | ------- |
+| [0078-subsets](https://github.com/shubhamjadha04/leetcode/tree/master/0078-subsets) |
 | [0136-single-number](https://github.com/shubhamjadha04/leetcode/tree/master/0136-single-number) |
 | [0137-single-number-ii](https://github.com/shubhamjadha04/leetcode/tree/master/0137-single-number-ii) |
 | [0190-reverse-bits](https://github.com/shubhamjadha04/leetcode/tree/master/0190-reverse-bits) |
@@ -510,6 +512,7 @@ Here i practice daily questions
 | [0040-combination-sum-ii](https://github.com/shubhamjadha04/leetcode/tree/master/0040-combination-sum-ii) |
 | [0046-permutations](https://github.com/shubhamjadha04/leetcode/tree/master/0046-permutations) |
 | [0047-permutations-ii](https://github.com/shubhamjadha04/leetcode/tree/master/0047-permutations-ii) |
+| [0078-subsets](https://github.com/shubhamjadha04/leetcode/tree/master/0078-subsets) |
 | [0131-palindrome-partitioning](https://github.com/shubhamjadha04/leetcode/tree/master/0131-palindrome-partitioning) |
 | [0216-combination-sum-iii](https://github.com/shubhamjadha04/leetcode/tree/master/0216-combination-sum-iii) |
 | [0257-binary-tree-paths](https://github.com/shubhamjadha04/leetcode/tree/master/0257-binary-tree-paths) |
