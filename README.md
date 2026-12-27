@@ -36,6 +36,7 @@ Here i practice daily questions
 | [1030-matrix-cells-in-distance-order](https://github.com/shubhamjadha04/leetcode/tree/master/1030-matrix-cells-in-distance-order) |
 | [1232-check-if-it-is-a-straight-line](https://github.com/shubhamjadha04/leetcode/tree/master/1232-check-if-it-is-a-straight-line) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/shubhamjadha04/leetcode/tree/master/1295-find-numbers-with-even-number-of-digits) |
+| [3894-traffic-signal-color](https://github.com/shubhamjadha04/leetcode/tree/master/3894-traffic-signal-color) |
 ## Database
 |  |
 | ------- |
@@ -432,6 +433,7 @@ Here i practice daily questions
 | [0884-uncommon-words-from-two-sentences](https://github.com/shubhamjadha04/leetcode/tree/master/0884-uncommon-words-from-two-sentences) |
 | [1160-find-words-that-can-be-formed-by-characters](https://github.com/shubhamjadha04/leetcode/tree/master/1160-find-words-that-can-be-formed-by-characters) |
 | [1366-rank-teams-by-votes](https://github.com/shubhamjadha04/leetcode/tree/master/1366-rank-teams-by-votes) |
+| [3894-traffic-signal-color](https://github.com/shubhamjadha04/leetcode/tree/master/3894-traffic-signal-color) |
 ## Quicksort
 |  |
 | ------- |
@@ -480,6 +482,7 @@ Here i practice daily questions
 | [1920-build-array-from-permutation](https://github.com/shubhamjadha04/leetcode/tree/master/1920-build-array-from-permutation) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/shubhamjadha04/leetcode/tree/master/2149-rearrange-array-elements-by-sign) |
 | [3842-toggle-light-bulbs](https://github.com/shubhamjadha04/leetcode/tree/master/3842-toggle-light-bulbs) |
+| [3894-traffic-signal-color](https://github.com/shubhamjadha04/leetcode/tree/master/3894-traffic-signal-color) |
 ## Stack
 |  |
 | ------- |
