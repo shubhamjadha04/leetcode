@@ -179,6 +179,7 @@ Here i practice daily questions
 | [2149-rearrange-array-elements-by-sign](https://github.com/shubhamjadha04/leetcode/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2643-row-with-maximum-ones](https://github.com/shubhamjadha04/leetcode/tree/master/2643-row-with-maximum-ones) |
 | [3842-toggle-light-bulbs](https://github.com/shubhamjadha04/leetcode/tree/master/3842-toggle-light-bulbs) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/shubhamjadha04/leetcode/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -392,6 +393,7 @@ Here i practice daily questions
 | [0525-contiguous-array](https://github.com/shubhamjadha04/leetcode/tree/master/0525-contiguous-array) |
 | [0724-find-pivot-index](https://github.com/shubhamjadha04/leetcode/tree/master/0724-find-pivot-index) |
 | [1480-running-sum-of-1d-array](https://github.com/shubhamjadha04/leetcode/tree/master/1480-running-sum-of-1d-array) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/shubhamjadha04/leetcode/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## String
 |  |
 | ------- |
