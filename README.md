@@ -172,6 +172,7 @@ Here i practice daily questions
 | [1394-find-lucky-integer-in-an-array](https://github.com/shubhamjadha04/leetcode/tree/master/1394-find-lucky-integer-in-an-array) |
 | [1403-minimum-subsequence-in-non-increasing-order](https://github.com/shubhamjadha04/leetcode/tree/master/1403-minimum-subsequence-in-non-increasing-order) |
 | [1480-running-sum-of-1d-array](https://github.com/shubhamjadha04/leetcode/tree/master/1480-running-sum-of-1d-array) |
+| [1534-count-good-triplets](https://github.com/shubhamjadha04/leetcode/tree/master/1534-count-good-triplets) |
 | [1539-kth-missing-positive-number](https://github.com/shubhamjadha04/leetcode/tree/master/1539-kth-missing-positive-number) |
 | [1608-special-array-with-x-elements-greater-than-or-equal-x](https://github.com/shubhamjadha04/leetcode/tree/master/1608-special-array-with-x-elements-greater-than-or-equal-x) |
 | [1920-build-array-from-permutation](https://github.com/shubhamjadha04/leetcode/tree/master/1920-build-array-from-permutation) |
@@ -658,4 +659,8 @@ Here i practice daily questions
 |  |
 | ------- |
 | [0051-n-queens](https://github.com/shubhamjadha04/leetcode/tree/master/0051-n-queens) |
+## Enumeration
+|  |
+| ------- |
+| [1534-count-good-triplets](https://github.com/shubhamjadha04/leetcode/tree/master/1534-count-good-triplets) |
 <!---LeetCode Topics End-->
