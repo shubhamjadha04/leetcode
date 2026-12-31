@@ -664,4 +664,8 @@ Here i practice daily questions
 |  |
 | ------- |
 | [1534-count-good-triplets](https://github.com/shubhamjadha04/leetcode/tree/master/1534-count-good-triplets) |
+## Graph Theory
+|  |
+| ------- |
+| [1791-find-center-of-star-graph](https://github.com/shubhamjadha04/leetcode/tree/master/1791-find-center-of-star-graph) |
 <!---LeetCode Topics End-->
