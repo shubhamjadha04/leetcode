@@ -542,6 +542,7 @@ Here i practice daily questions
 |  |
 | ------- |
 | [0083-remove-duplicates-from-sorted-list](https://github.com/shubhamjadha04/leetcode/tree/master/0083-remove-duplicates-from-sorted-list) |
+| [0237-delete-node-in-a-linked-list](https://github.com/shubhamjadha04/leetcode/tree/master/0237-delete-node-in-a-linked-list) |
 | [0705-design-hashset](https://github.com/shubhamjadha04/leetcode/tree/master/0705-design-hashset) |
 | [0706-design-hashmap](https://github.com/shubhamjadha04/leetcode/tree/master/0706-design-hashmap) |
 ## Interactive
