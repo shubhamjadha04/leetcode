@@ -542,6 +542,7 @@ Here i practice daily questions
 |  |
 | ------- |
 | [0083-remove-duplicates-from-sorted-list](https://github.com/shubhamjadha04/leetcode/tree/master/0083-remove-duplicates-from-sorted-list) |
+| [0206-reverse-linked-list](https://github.com/shubhamjadha04/leetcode/tree/master/0206-reverse-linked-list) |
 | [0237-delete-node-in-a-linked-list](https://github.com/shubhamjadha04/leetcode/tree/master/0237-delete-node-in-a-linked-list) |
 | [0705-design-hashset](https://github.com/shubhamjadha04/leetcode/tree/master/0705-design-hashset) |
 | [0706-design-hashmap](https://github.com/shubhamjadha04/leetcode/tree/master/0706-design-hashmap) |
@@ -603,6 +604,7 @@ Here i practice daily questions
 |  |
 | ------- |
 | [0050-powx-n](https://github.com/shubhamjadha04/leetcode/tree/master/0050-powx-n) |
+| [0206-reverse-linked-list](https://github.com/shubhamjadha04/leetcode/tree/master/0206-reverse-linked-list) |
 | [0231-power-of-two](https://github.com/shubhamjadha04/leetcode/tree/master/0231-power-of-two) |
 | [0326-power-of-three](https://github.com/shubhamjadha04/leetcode/tree/master/0326-power-of-three) |
 | [0342-power-of-four](https://github.com/shubhamjadha04/leetcode/tree/master/0342-power-of-four) |
