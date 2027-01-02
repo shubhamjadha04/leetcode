@@ -372,6 +372,7 @@ Here i practice daily questions
 | ------- |
 | [0011-container-with-most-water](https://github.com/shubhamjadha04/leetcode/tree/master/0011-container-with-most-water) |
 | [0015-3sum](https://github.com/shubhamjadha04/leetcode/tree/master/0015-3sum) |
+| [0019-remove-nth-node-from-end-of-list](https://github.com/shubhamjadha04/leetcode/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0141-linked-list-cycle](https://github.com/shubhamjadha04/leetcode/tree/master/0141-linked-list-cycle) |
 | [0189-rotate-array](https://github.com/shubhamjadha04/leetcode/tree/master/0189-rotate-array) |
 | [0202-happy-number](https://github.com/shubhamjadha04/leetcode/tree/master/0202-happy-number) |
@@ -549,6 +550,7 @@ Here i practice daily questions
 ## Linked List
 |  |
 | ------- |
+| [0019-remove-nth-node-from-end-of-list](https://github.com/shubhamjadha04/leetcode/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0083-remove-duplicates-from-sorted-list](https://github.com/shubhamjadha04/leetcode/tree/master/0083-remove-duplicates-from-sorted-list) |
 | [0141-linked-list-cycle](https://github.com/shubhamjadha04/leetcode/tree/master/0141-linked-list-cycle) |
 | [0206-reverse-linked-list](https://github.com/shubhamjadha04/leetcode/tree/master/0206-reverse-linked-list) |
