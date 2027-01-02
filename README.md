@@ -268,6 +268,7 @@ Here i practice daily questions
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/shubhamjadha04/leetcode/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1366-rank-teams-by-votes](https://github.com/shubhamjadha04/leetcode/tree/master/1366-rank-teams-by-votes) |
 | [1394-find-lucky-integer-in-an-array](https://github.com/shubhamjadha04/leetcode/tree/master/1394-find-lucky-integer-in-an-array) |
+| [1796-second-largest-digit-in-a-string](https://github.com/shubhamjadha04/leetcode/tree/master/1796-second-largest-digit-in-a-string) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/shubhamjadha04/leetcode/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2133-check-if-every-row-and-column-contains-all-numbers](https://github.com/shubhamjadha04/leetcode/tree/master/2133-check-if-every-row-and-column-contains-all-numbers) |
 | [3842-toggle-light-bulbs](https://github.com/shubhamjadha04/leetcode/tree/master/3842-toggle-light-bulbs) |
@@ -443,6 +444,7 @@ Here i practice daily questions
 | [0884-uncommon-words-from-two-sentences](https://github.com/shubhamjadha04/leetcode/tree/master/0884-uncommon-words-from-two-sentences) |
 | [1160-find-words-that-can-be-formed-by-characters](https://github.com/shubhamjadha04/leetcode/tree/master/1160-find-words-that-can-be-formed-by-characters) |
 | [1366-rank-teams-by-votes](https://github.com/shubhamjadha04/leetcode/tree/master/1366-rank-teams-by-votes) |
+| [1796-second-largest-digit-in-a-string](https://github.com/shubhamjadha04/leetcode/tree/master/1796-second-largest-digit-in-a-string) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/shubhamjadha04/leetcode/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3894-traffic-signal-color](https://github.com/shubhamjadha04/leetcode/tree/master/3894-traffic-signal-color) |
 ## Quicksort
