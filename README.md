@@ -37,6 +37,7 @@ Here i practice daily questions
 | [1030-matrix-cells-in-distance-order](https://github.com/shubhamjadha04/leetcode/tree/master/1030-matrix-cells-in-distance-order) |
 | [1232-check-if-it-is-a-straight-line](https://github.com/shubhamjadha04/leetcode/tree/master/1232-check-if-it-is-a-straight-line) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/shubhamjadha04/leetcode/tree/master/1295-find-numbers-with-even-number-of-digits) |
+| [1863-sum-of-all-subset-xor-totals](https://github.com/shubhamjadha04/leetcode/tree/master/1863-sum-of-all-subset-xor-totals) |
 | [3894-traffic-signal-color](https://github.com/shubhamjadha04/leetcode/tree/master/3894-traffic-signal-color) |
 ## Database
 |  |
@@ -175,6 +176,7 @@ Here i practice daily questions
 | [1534-count-good-triplets](https://github.com/shubhamjadha04/leetcode/tree/master/1534-count-good-triplets) |
 | [1539-kth-missing-positive-number](https://github.com/shubhamjadha04/leetcode/tree/master/1539-kth-missing-positive-number) |
 | [1608-special-array-with-x-elements-greater-than-or-equal-x](https://github.com/shubhamjadha04/leetcode/tree/master/1608-special-array-with-x-elements-greater-than-or-equal-x) |
+| [1863-sum-of-all-subset-xor-totals](https://github.com/shubhamjadha04/leetcode/tree/master/1863-sum-of-all-subset-xor-totals) |
 | [1920-build-array-from-permutation](https://github.com/shubhamjadha04/leetcode/tree/master/1920-build-array-from-permutation) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/shubhamjadha04/leetcode/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/shubhamjadha04/leetcode/tree/master/2089-find-target-indices-after-sorting-array) |
@@ -224,6 +226,7 @@ Here i practice daily questions
 | [0645-set-mismatch](https://github.com/shubhamjadha04/leetcode/tree/master/0645-set-mismatch) |
 | [0832-flipping-an-image](https://github.com/shubhamjadha04/leetcode/tree/master/0832-flipping-an-image) |
 | [1356-sort-integers-by-the-number-of-1-bits](https://github.com/shubhamjadha04/leetcode/tree/master/1356-sort-integers-by-the-number-of-1-bits) |
+| [1863-sum-of-all-subset-xor-totals](https://github.com/shubhamjadha04/leetcode/tree/master/1863-sum-of-all-subset-xor-totals) |
 | [2220-minimum-bit-flips-to-convert-number](https://github.com/shubhamjadha04/leetcode/tree/master/2220-minimum-bit-flips-to-convert-number) |
 ## Hash Table
 |  |
@@ -534,6 +537,7 @@ Here i practice daily questions
 | [0131-palindrome-partitioning](https://github.com/shubhamjadha04/leetcode/tree/master/0131-palindrome-partitioning) |
 | [0216-combination-sum-iii](https://github.com/shubhamjadha04/leetcode/tree/master/0216-combination-sum-iii) |
 | [0257-binary-tree-paths](https://github.com/shubhamjadha04/leetcode/tree/master/0257-binary-tree-paths) |
+| [1863-sum-of-all-subset-xor-totals](https://github.com/shubhamjadha04/leetcode/tree/master/1863-sum-of-all-subset-xor-totals) |
 ## Tree
 |  |
 | ------- |
@@ -672,8 +676,13 @@ Here i practice daily questions
 |  |
 | ------- |
 | [1534-count-good-triplets](https://github.com/shubhamjadha04/leetcode/tree/master/1534-count-good-triplets) |
+| [1863-sum-of-all-subset-xor-totals](https://github.com/shubhamjadha04/leetcode/tree/master/1863-sum-of-all-subset-xor-totals) |
 ## Graph Theory
 |  |
 | ------- |
 | [1791-find-center-of-star-graph](https://github.com/shubhamjadha04/leetcode/tree/master/1791-find-center-of-star-graph) |
+## Combinatorics
+|  |
+| ------- |
+| [1863-sum-of-all-subset-xor-totals](https://github.com/shubhamjadha04/leetcode/tree/master/1863-sum-of-all-subset-xor-totals) |
 <!---LeetCode Topics End-->
